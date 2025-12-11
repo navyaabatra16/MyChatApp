@@ -1,50 +1,24 @@
-# Welcome to your Expo app 👋
+# My Chat App 💬
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A real-time messaging application built with React Native (Expo) and Firebase.
 
-## Get started
+## Features
+* **Real-time Messaging:** Messages appear instantly using Firestore.
+* **Typing Indicator:** Shows when the other user is typing (using Realtime Database).
+* **Delete Messages:** Long-press to delete messages securely.
+* **Authentication:** Secure login and signup.
 
-1. Install dependencies
+## Screenshots
+| Login Screen | Chat Screen |
+|:---:|:---:|
+| <img src="./screenshots/Screenshot 2025-12-11 192847.png" width="200"> | <img src="./screenshots/Screenshot 2025-12-11 192847.png" width="200"> |
 
-   ```bash
-   npm install
-   ```
+*(Note: Change the filenames above to match your actual screenshot names!)*
 
-2. Start the app
+## Download the App
+You can download the APK file directly from this repository to test it on an Android device:
+[Download ChatApp.apk](./ChatApp.apk)
 
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+## Tech Stack
+* **Frontend:** React Native, Expo
+* **Backend:** Firebase (Firestore, Realtime Database, Auth)
